@@ -42,5 +42,3 @@
 - 地图参考 © [OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright)和 Esri World Imagery。部分材质、天空和植物来自 [Poly Haven](https://polyhaven.com/license) 的 CC0 素材。
 - 自华园银色坐像改编自 Scan the World 的 [The Thinker](https://commons.wikimedia.org/wiki/File:Scan_the_World_-_The_Thinker_%28Auguste_Rodin%29.stl)。该网格经过缩放、整理和重新着色，沿用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
 - 校徽、题字、十五运会吉祥物等第三方作品的权利归相应权利人。项目尚未为原创部分指定通用开源许可证。
-
-展示方式参考 [《青浦·入夜》](https://github.com/rebornto/shupl-qingpu-campus)。如果你记得的校园有些不同，欢迎在 [Issues](https://github.com/HydroxideOH/blender-hsfz-shipai-campus/issues) 留下地点、年份和细节。
